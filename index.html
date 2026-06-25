@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krista Kenney — Soft Power, Steady Living™</title>
+<meta name="description" content="A six-week coaching cohort for ambitious women who are tired of pushing harder. Find your way back to clarity, calm, and confidence.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Krista Kenney — Soft Power, Steady Living™">
+<meta property="og:description" content="A six-week coaching cohort for women who want clarity, calm, and confidence — without losing themselves.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23EEE2DE'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='22' font-style='italic' text-anchor='middle' fill='%23845E55'%3Ek%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Krista Kenney",
+  "jobTitle": "Coach, Educator, Researcher",
+  "description": "Coach for ambitious women navigating work, motherhood, and identity.",
+  "url": "",
+  "knowsAbout": ["Coaching", "Organizational Behavior", "Burnout Research", "Women's Leadership"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --rose:        #EEE2DE;
+  --rose-2:      #E4D2CD;
+  --rose-3:      #D9C1BA;
+  --rose-card:   #F7EBE7;
+  --chocolate:   #2F261F;
+  --chocolate-2: #3A2F26;
+  --ink:         #2A201A;
+  --ink-soft:    #5E5147;
+  --ink-quiet:   #8E8273;
+  --taupe:       #A37C72;
+  --taupe-deep:  #845E55;
+  --taupe-soft:  #C8A99F;
+  --rule:        #D5BFB7;
+  --rule-soft:   #E2D0CA;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--rose);
+  color:var(--ink);
+  font-family:'Cormorant Garamond',Georgia,serif;
+  font-size:18px;
+  line-height:1.7;
+  font-weight:400;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+/* shared utilities */
+.eyebrow{
+  font-family:'Montserrat',sans-serif;
+  font-weight:300;
+  font-size:0.7rem;
+  letter-spacing:0.34em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  display:inline-block;
+}
+.eyebrow-light{color:var(--taupe-soft)}
+
+.rule-thin{
+  display:block;
+  width:48px;
+  height:1px;
+  background:var(--taupe);
+  margin:28px auto;
+  border:none;
+}
+
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(24px,5vw,56px)}
+.wrap-narrow{max-width:740px;margin:0 auto;padding:0 clamp(24px,5vw,40px)}
+.wrap-tight{max-width:580px;margin:0 auto;padding:0 clamp(24px,5vw,32px)}
+section{padding:clamp(96px,14vh,160px) 0;position:relative}
+
+/* NAV */
+nav.top{
+  position:absolute;
+  top:0;left:0;right:0;
+  z-index:10;
+  padding:32px clamp(24px,5vw,56px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav.top .mark{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  font-size:1.15rem;
+  color:#FFFFFF;
+  letter-spacing:0.01em;
+  text-shadow:0 1px 10px rgba(47,38,31,0.35);
+}
+nav.top .nav-cta{
+  font-family:'Montserrat',sans-serif;
+  font-weight:400;
+  font-size:0.7rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:#FFFFFF;
+  text-decoration:none;
+  padding:13px 24px;
+  border:1px solid rgba(255,255,255,0.55);
+  transition:background .25s ease, color .25s ease, border-color .25s ease;
+  text-shadow:0 1px 10px rgba(47,38,31,0.35);
+}
+nav.top .nav-cta:hover{
+  background:#FFFFFF;
+  color:var(--chocolate);
+  text-shadow:none;
+  border-color:#FFFFFF;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  position:relative;
+  padding:160px 24px 120px;
+  background:
+    linear-gradient(180deg,
+      rgba(232,210,205,0.55) 0%,
+      rgba(217,193,186,0.4) 50%,
+      rgba(238,226,222,0.7) 100%),
+    url('https://images.unsplash.com/photo-1490750967868-a8bb07a67005?w=2400&q=85&auto=format')
+      center/cover no-repeat,
+    var(--rose-2);
+}
+.hero::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:radial-gradient(ellipse at center,
+    transparent 30%,
+    rgba(238,226,222,0.35) 100%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;
+  z-index:2;
+  max-width:820px;
+}
+.hero .eyebrow{
+  color:var(--ink-soft);
+  margin-bottom:36px;
+}
+.hero h1{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:300;
+  font-size:clamp(3rem,8vw,6.5rem);
+  line-height:1;
+  letter-spacing:-0.02em;
+  color:var(--ink);
+  margin:0 0 32px;
+}
+.hero h1 em{
+  font-style:italic;
+  font-weight:400;
+  color:var(--taupe-deep);
+}
+.hero h1 .tm{
+  font-size:0.22em;
+  vertical-align:super;
+  color:var(--taupe-deep);
+  font-style:normal;
+  margin-left:0.15em;
+  font-weight:400;
+}
+.hero .lede{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-weight:300;
+  font-size:clamp(1.2rem,2.2vw,1.5rem);
+  line-height:1.5;
+  color:var(--ink-soft);
+  max-width:520px;
+  margin:0 auto 48px;
+}
+.hero-fade{
+  opacity:0;
+  transform:translateY(12px);
+  animation:heroIn 1.4s ease forwards 0.2s;
+}
+@keyframes heroIn{to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){
+  .hero-fade{animation:none;opacity:1;transform:none}
+}
+
+/* BUTTONS */
+.btn{
+  display:inline-block;
+  padding:19px 42px;
+  background:var(--taupe-deep);
+  color:#FFFFFF;
+  font-family:'Montserrat',sans-serif;
+  font-weight:400;
+  font-size:0.72rem;
+  letter-spacing:0.32em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  transition:background .3s ease, transform .3s ease;
+}
+.btn:hover{background:var(--chocolate);transform:translateY(-1px)}
+.btn-light{background:#FFFFFF;color:var(--chocolate)}
+.btn-light:hover{background:var(--rose-card);color:var(--chocolate)}
+
+/* TYPE SCALE — proper hierarchy */
+.display-xl{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:300;
+  font-size:clamp(2.4rem,5.5vw,4rem);
+  line-height:1.05;
+  letter-spacing:-0.018em;
+  color:var(--ink);
+}
+.display-xl em{font-style:italic;font-weight:400}
+.display-l{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  font-size:clamp(2rem,4vw,3rem);
+  line-height:1.1;
+  letter-spacing:-0.012em;
+  color:var(--ink);
+}
+.display-l em{font-style:italic}
+.display-m{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  font-size:clamp(1.4rem,2.4vw,1.85rem);
+  line-height:1.2;
+  color:var(--ink);
+}
+
+/* SECTION: emotional hook (italic column) */
+.hook{
+  text-align:center;
+  background:var(--rose);
+}
+.hook .lede-block{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.2rem;
+  line-height:1.75;
+  color:var(--ink-soft);
+  max-width:560px;
+  margin:0 auto 80px;
+}
+.hook .lede-block em{font-style:italic;color:var(--ink)}
+.thoughts-column{
+  max-width:520px;
+  margin:0 auto;
+}
+.thoughts-column .label{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.05rem;
+  color:var(--taupe-deep);
+  text-align:center;
+  margin-bottom:48px;
+}
+.thoughts-column .thought{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-weight:300;
+  font-size:clamp(1.3rem,2.4vw,1.7rem);
+  line-height:1.45;
+  color:var(--ink);
+  text-align:center;
+  margin-bottom:36px;
+}
+.thoughts-column .thought:last-of-type{margin-bottom:0}
+.thoughts-column .closing{
+  margin-top:80px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.2rem;
+  color:var(--taupe-deep);
+  text-align:center;
+}
+
+/* SECTION: promise */
+.promise{
+  background:var(--rose-card);
+  text-align:center;
+}
+.promise .opener{
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(1.15rem,2.2vw,1.35rem);
+  font-style:italic;
+  color:var(--ink-soft);
+  max-width:560px;
+  margin:0 auto 48px;
+  line-height:1.6;
+}
+.intersections{
+  max-width:380px;
+  margin:0 auto 64px;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-weight:400;
+  font-size:clamp(1.15rem,2vw,1.4rem);
+  line-height:2;
+  color:var(--ink);
+  list-style:none;
+}
+.nots{
+  max-width:560px;
+  margin:0 auto;
+  font-family:'Cormorant Garamond',serif;
+}
+.nots .not{
+  font-size:1.05rem;
+  color:var(--ink-quiet);
+  margin-bottom:8px;
+  font-weight:300;
+}
+.nots .yes{
+  margin-top:32px;
+  font-size:clamp(1.4rem,2.8vw,1.9rem);
+  font-weight:400;
+  color:var(--ink);
+  letter-spacing:-0.005em;
+  line-height:1.3;
+}
+.nots .yes em{font-style:italic;color:var(--taupe-deep)}
+
+/* SECTION: dark transformation */
+.dark-section{
+  background:var(--chocolate);
+  color:var(--rose);
+  padding:clamp(112px,16vh,180px) 0;
+  text-align:center;
+}
+.dark-section .eyebrow{color:var(--taupe-soft)}
+.dark-section h2{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:300;
+  font-size:clamp(2rem,4vw,3rem);
+  line-height:1.15;
+  color:var(--rose);
+  margin:28px auto 16px;
+  max-width:22ch;
+  letter-spacing:-0.012em;
+}
+.dark-section h2 em{font-style:italic;color:#E5C7BD;font-weight:400}
+.dark-section .sub{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.1rem;
+  color:var(--taupe-soft);
+  margin-bottom:64px;
+}
+.dash-list{
+  list-style:none;
+  max-width:480px;
+  margin:0 auto;
+  text-align:left;
+}
+.dash-list li{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.15rem;
+  line-height:2.1;
+  color:var(--rose);
+  display:grid;
+  grid-template-columns:28px 1fr;
+  gap:18px;
+}
+.dash-list li::before{
+  content:"—";
+  color:var(--taupe-soft);
+  font-style:italic;
+}
+
+/* SECTION: program snapshot */
+.snapshot{
+  background:var(--rose);
+  text-align:center;
+}
+.snapshot h2{margin-bottom:16px}
+.snapshot .opener{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.05rem;
+  color:var(--taupe-deep);
+  margin-bottom:48px;
+}
+.includes{
+  list-style:none;
+  max-width:560px;
+  margin:0 auto;
+  text-align:left;
+}
+.includes li{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;
+  line-height:1.55;
+  color:var(--ink);
+  display:grid;
+  grid-template-columns:22px 1fr;
+  gap:18px;
+  padding:20px 0;
+  border-bottom:1px solid var(--rule);
+}
+.includes li:last-child{border-bottom:none}
+.includes li::before{
+  content:"—";
+  color:var(--taupe);
+}
+
+/* SECTION: logistics — practical info */
+.logistics{
+  background:var(--rose-2);
+  text-align:center;
+}
+.logistics .eyebrow{margin-bottom:24px}
+.logistics h2{margin-bottom:56px}
+.details-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:1px;
+  background:var(--rule);
+  max-width:680px;
+  margin:0 auto;
+  border:1px solid var(--rule);
+}
+@media (max-width:560px){
+  .details-grid{grid-template-columns:1fr}
+}
+.detail{
+  background:var(--rose-2);
+  padding:36px 24px;
+  text-align:center;
+}
+.detail .label{
+  font-family:'Montserrat',sans-serif;
+  font-size:0.65rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:14px;
+}
+.detail .value{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:400;
+  font-size:1.35rem;
+  line-height:1.3;
+  color:var(--ink);
+}
+.detail .value em{font-style:italic;color:var(--taupe-deep)}
+.detail .meta{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:0.95rem;
+  color:var(--ink-soft);
+  margin-top:6px;
+}
+
+/* SECTION: about Krista */
+.about{
+  background:var(--rose);
+  padding:clamp(112px,16vh,180px) 0;
+}
+.about-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(48px,7vw,112px);
+  align-items:center;
+}
+@media (max-width:820px){
+  .about-grid{grid-template-columns:1fr;gap:64px}
+  .about-portrait{order:-1;max-width:380px;margin:0 auto}
+}
+.about-text .eyebrow{margin-bottom:28px}
+.about-text h2{
+  margin-bottom:32px;
+  max-width:14ch;
+}
+.about-text p{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;
+  line-height:1.75;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+  max-width:46ch;
+}
+.about-text p strong{
+  font-weight:400;
+  font-style:italic;
+  color:var(--ink);
+}
+.blend{
+  margin-top:36px;
+  padding-top:32px;
+  border-top:1px solid var(--rule);
+}
+.blend-title{
+  font-family:'Montserrat',sans-serif;
+  font-size:0.7rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:18px;
+}
+.blend-list{
+  list-style:none;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.05rem;
+  line-height:2;
+  color:var(--ink);
+  columns:2;
+  column-gap:24px;
+}
+@media (max-width:560px){.blend-list{columns:1}}
+
+/* Portrait — straight, no tilt */
+.portrait-frame{
+  background:#FFFFFF;
+  padding:20px 20px 20px;
+  box-shadow:
+    0 1px 2px rgba(0,0,0,0.04),
+    0 24px 60px -24px rgba(47,38,31,0.25);
+  max-width:440px;
+  margin:0 auto;
+}
+.portrait-img{
+  width:100%;
+  aspect-ratio:4/5;
+  background:
+    linear-gradient(180deg,
+      rgba(238,226,222,0.05) 0%,
+      rgba(47,38,31,0.08) 100%),
+    url('https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=1200&q=85&auto=format')
+      center/cover no-repeat,
+    var(--rose-3);
+}
+.portrait-label{
+  padding-top:18px;
+  text-align:center;
+  font-family:'Cormorant Garamond',serif;
+}
+.portrait-label .name{
+  font-size:1.15rem;
+  font-weight:500;
+  color:var(--ink);
+  letter-spacing:0.01em;
+}
+.portrait-label .credential{
+  font-style:italic;
+  font-size:0.95rem;
+  color:var(--ink-soft);
+  margin-top:4px;
+}
+
+/* SECTION: FAQ */
+.faq{
+  background:var(--rose-card);
+  text-align:center;
+}
+.faq h2{margin-bottom:64px}
+.faq-list{
+  max-width:680px;
+  margin:0 auto;
+  text-align:left;
+}
+.faq-item{
+  padding:32px 0;
+  border-bottom:1px solid var(--rule);
+}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  font-size:1.25rem;
+  color:var(--ink);
+  margin-bottom:12px;
+  letter-spacing:-0.005em;
+}
+.faq-a{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.05rem;
+  line-height:1.7;
+  color:var(--ink-soft);
+}
+.faq-a em{font-style:italic;color:var(--ink)}
+
+/* SECTION: final invitation + reserve */
+.invitation{
+  background:var(--chocolate);
+  color:var(--rose);
+  padding:clamp(112px,16vh,180px) 0;
+  text-align:center;
+  position:relative;
+  overflow:hidden;
+}
+.invitation::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(ellipse at top,
+      rgba(132,94,85,0.25) 0%,
+      transparent 60%);
+  pointer-events:none;
+}
+.invitation-inner{position:relative;z-index:2}
+.invitation .eyebrow{color:var(--taupe-soft);margin-bottom:32px;display:inline-block}
+.invitation h2{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:300;
+  font-style:italic;
+  font-size:clamp(2.2rem,5vw,3.6rem);
+  line-height:1.15;
+  color:var(--rose);
+  max-width:22ch;
+  margin:0 auto 24px;
+  letter-spacing:-0.015em;
+}
+.invitation .invitation-body{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.2rem;
+  line-height:1.6;
+  color:#D9C1BA;
+  max-width:520px;
+  margin:0 auto 56px;
+}
+.invitation form{
+  max-width:480px;
+  margin:0 auto;
+  text-align:left;
+  padding-top:32px;
+  border-top:1px solid rgba(213,191,183,0.18);
+}
+.invitation form .form-label{
+  font-family:'Montserrat',sans-serif;
+  font-size:0.7rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:var(--taupe-soft);
+  text-align:center;
+  margin-bottom:32px;
+}
+.field{margin-bottom:24px}
+.field label{
+  display:block;
+  font-family:'Montserrat',sans-serif;
+  font-size:0.65rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:var(--taupe-soft);
+  margin-bottom:10px;
+}
+.field label .optional{
+  text-transform:none;
+  letter-spacing:0.02em;
+  font-style:italic;
+  color:var(--ink-quiet);
+  font-family:'Cormorant Garamond',serif;
+  font-size:0.9rem;
+  margin-left:6px;
+}
+.field input, .field textarea{
+  width:100%;
+  background:transparent;
+  border:1px solid rgba(213,191,183,0.3);
+  padding:14px 18px;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.02rem;
+  color:var(--rose);
+  font-style:italic;
+  transition:border-color .25s ease;
+}
+.field input::placeholder, .field textarea::placeholder{
+  color:var(--ink-quiet);
+  font-style:italic;
+}
+.field input:focus, .field textarea:focus{
+  outline:none;
+  border-color:var(--taupe);
+}
+.field textarea{min-height:110px;resize:vertical;font-family:inherit}
+.submit-row{text-align:center;margin-top:36px}
+.invitation .btn{background:var(--rose);color:var(--chocolate)}
+.invitation .btn:hover{background:#FFFFFF;color:var(--chocolate)}
+
+/* FOOTER — slim */
+footer{
+  background:var(--chocolate-2);
+  color:#B5A89E;
+  padding:56px 0 32px;
+  text-align:center;
+}
+.footer-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 clamp(24px,5vw,56px);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:24px;
+}
+.footer-name{
+  font-family:'Cormorant Garamond',serif;
+  font-size:1.1rem;
+  color:var(--rose);
+}
+.footer-name em{font-style:italic;color:var(--taupe-soft);font-weight:400}
+.footer-links{
+  display:flex;
+  gap:32px;
+  font-family:'Montserrat',sans-serif;
+  font-size:0.7rem;
+  letter-spacing:0.28em;
+  text-transform:uppercase;
+}
+.footer-links a{
+  color:#B5A89E;
+  text-decoration:none;
+  transition:color .25s ease;
+}
+.footer-links a:hover{color:var(--rose)}
+.footer-meta{
+  margin-top:32px;
+  padding-top:24px;
+  border-top:1px solid rgba(213,191,183,0.12);
+  font-family:'Montserrat',sans-serif;
+  font-size:0.65rem;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:#8E8273;
+  max-width:1180px;
+  margin-left:auto;
+  margin-right:auto;
+  padding-left:clamp(24px,5vw,56px);
+  padding-right:clamp(24px,5vw,56px);
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:12px;
+}
+
+/* accessibility */
+a:focus-visible, button:focus-visible, .btn:focus-visible,
+input:focus-visible, textarea:focus-visible{
+  outline:2px solid var(--taupe-deep);
+  outline-offset:3px;
+}
+
+/* mobile */
+@media (max-width:640px){
+  nav.top{padding:20px 24px}
+  nav.top .mark{font-size:1rem}
+  nav.top .nav-cta{padding:10px 18px;font-size:0.62rem}
+  .hero{min-height:90vh;padding:140px 20px 90px}
+  .footer-inner{flex-direction:column}
+  .footer-meta{flex-direction:column;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="mark">Krista Kenney</div>
+  <a class="nav-cta" href="#invitation">Join the Cohort</a>
+</nav>
+
+<section class="hero">
+  <div class="hero-inner hero-fade">
+    <div class="eyebrow">a six-week coaching cohort</div>
+    <h1>Soft <em>Power,</em><br>Steady <em>Living</em><span class="tm">™</span></h1>
+    <p class="lede">A steadier, more grounded way to move through your life — for the woman who has been holding everything together.</p>
+    <a class="btn" href="#invitation">Join the Cohort</a>
+  </div>
+</section>
+
+<section class="hook">
+  <div class="wrap-narrow">
+    <div style="text-align:center">
+      <span class="eyebrow">on being stretched thin</span>
+      <hr class="rule-thin" aria-hidden="true">
+    </div>
+    <p class="lede-block">You've been holding everything together for everyone else. You're capable, committed, and deeply responsible — but also tired, stretched thin, and <em>craving space to breathe.</em></p>
+
+    <div class="thoughts-column">
+      <p class="label">If you've ever thought —</p>
+      <p class="thought">"I don't feel like myself anymore."</p>
+      <p class="thought">"I'm overwhelmed, but I keep going."</p>
+      <p class="thought">"I want to be present, not just productive."</p>
+      <p class="thought">"I'm ambitious, but I'm exhausted."</p>
+      <p class="thought">"Something has to shift — I just don't know what."</p>
+      <p class="closing">…then you're in the right place.</p>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap-narrow">
+    <div style="text-align:center">
+      <span class="eyebrow">what this space offers</span>
+      <hr class="rule-thin" aria-hidden="true">
+    </div>
+    <h2 class="display-xl" style="text-align:center;margin-bottom:32px">A return to <em>steadiness, clarity, and self-trust.</em></h2>
+    <p class="opener">Soft Power, Steady Living™ is a coaching experience designed for women navigating the messy, beautiful intersections of —</p>
+
+    <ul class="intersections">
+      <li>Work</li>
+      <li>Motherhood</li>
+      <li>Identity</li>
+      <li>Ambition</li>
+      <li>Caregiving</li>
+      <li>Transitions</li>
+      <li>Emotional load</li>
+    </ul>
+
+    <div class="nots">
+      <p class="not">This is not a leadership bootcamp.</p>
+      <p class="not">This is not a productivity overhaul.</p>
+      <p class="not">This is not a "fix yourself" program.</p>
+      <p class="yes">It is a return to <em>steadiness</em>, clarity, and self-trust.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark-section">
+  <div class="wrap-narrow">
+    <span class="eyebrow">what you'll experience</span>
+    <h2>Through evidence-informed tools, weekly coaching, and guided reflection — <em>you'll learn how to:</em></h2>
+    <p class="sub">A gentler, wiser way to live.</p>
+
+    <ul class="dash-list">
+      <li>Reclaim your sense of self</li>
+      <li>Reduce overwhelm and emotional load</li>
+      <li>Create boundaries that feel empowering</li>
+      <li>Make confident, values-aligned decisions</li>
+      <li>Navigate transitions with steadiness</li>
+      <li>Cultivate soft power in relationships and work</li>
+      <li>Design a life rhythm that supports your wellbeing</li>
+    </ul>
+  </div>
+</section>
+
+<section class="snapshot">
+  <div class="wrap-narrow">
+    <div style="text-align:center">
+      <span class="eyebrow">the program</span>
+      <hr class="rule-thin" aria-hidden="true">
+    </div>
+    <h2 class="display-l" style="text-align:center">Six weeks. <em>One steady cohort.</em></h2>
+    <p class="opener" style="text-align:center">What's included —</p>
+
+    <ul class="includes">
+      <li>Six weeks of live group coaching</li>
+      <li>Weekly reflection practices</li>
+      <li>Evidence-informed teaching rooted in organizational behavior and burnout research</li>
+      <li>A private community for connection and support</li>
+      <li>Optional 1:1 deep-dive sessions</li>
+      <li>A closing integration retreat</li>
+    </ul>
+  </div>
+</section>
+
+<section class="logistics">
+  <div class="wrap">
+    <div style="text-align:center">
+      <span class="eyebrow">the details</span>
+      <h2 class="display-l">Designed to fit a <em>real woman's life.</em></h2>
+    </div>
+
+    <div class="details-grid">
+      <div class="detail">
+        <div class="label">Next cohort</div>
+        <div class="value"><em>Spring 2026</em></div>
+        <div class="meta">Six consecutive weeks</div>
+      </div>
+      <div class="detail">
+        <div class="label">Time</div>
+        <div class="value">~90 minutes per week</div>
+        <div class="meta">Live sessions, recordings included</div>
+      </div>
+      <div class="detail">
+        <div class="label">Format</div>
+        <div class="value">Live virtual cohort</div>
+        <div class="meta">Optional in-person closing retreat</div>
+      </div>
+      <div class="detail">
+        <div class="label">Investment</div>
+        <div class="value"><em>$1,800</em></div>
+        <div class="meta">Payment plans available</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="approach">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="eyebrow">about krista</span>
+        <h2 class="display-xl">Coaching that sees <em>the whole woman.</em></h2>
+        <p>As a working mom, educator, and researcher, Krista understands the realities women face — <strong>the emotional load, the identity shifts, the invisible labor, the pressure to be everything to everyone.</strong></p>
+        <p>Her work blends systems thinking with deep compassion. Practical frameworks, evidence-informed teaching, and conversations that meet you exactly where you are — without asking you to perform harder or become someone else.</p>
+
+        <div class="blend">
+          <div class="blend-title">A blended practice of</div>
+          <ul class="blend-list">
+            <li>Systems thinking</li>
+            <li>Organizational behavior</li>
+            <li>Burnout research</li>
+            <li>Spiritual grounding</li>
+            <li>Compassion + perspective</li>
+            <li>Practical, real-life tools</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="about-portrait">
+        <div class="portrait-frame">
+          <div class="portrait-img" role="img" aria-label="Portrait of Krista Kenney"></div>
+          <div class="portrait-label">
+            <div class="name">Krista Kenney</div>
+            <div class="credential">Coach · Educator · Mother</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="faq">
+  <div class="wrap-narrow">
+    <div style="text-align:center">
+      <span class="eyebrow">honest questions</span>
+      <h2 class="display-l">Things women ask <em>before saying yes.</em></h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Is this for me if I'm not a mother?</div>
+        <div class="faq-a">Yes. The cohort is designed for any woman navigating the emotional load of work, caregiving, ambition, and identity — whether or not she has children. The work translates.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">What if I miss a session?</div>
+        <div class="faq-a">All live sessions are recorded and shared within 24 hours. The reflection practices and community remain available throughout — <em>this work is designed for women whose lives don't always cooperate.</em></div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Is this therapy?</div>
+        <div class="faq-a">No. This is coaching — forward-looking, practice-based, and rooted in evidence from organizational behavior and burnout research. Krista will recommend a therapist if that's what you actually need.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How big is the cohort?</div>
+        <div class="faq-a">Intentionally small. Each cohort is capped to keep the conversations close and the support real.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">What if it's not the right fit?</div>
+        <div class="faq-a">Reach out before the cohort begins and we'll have an honest conversation. The goal is not to fill seats — it's to make sure this is genuinely the right next step for you.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="invitation" id="invitation">
+  <div class="invitation-inner wrap-narrow">
+    <span class="eyebrow">a warm invitation</span>
+    <h2>You don't have to keep holding everything alone.</h2>
+    <p class="invitation-body">If you're ready to move through your life with more steadiness, clarity, and soft power — I'd love to walk with you.</p>
+
+    <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you — we\'ll be in touch';">
+      <div class="form-label">Reserve your spot in the next cohort</div>
+
+      <div class="field">
+        <label>Name</label>
+        <input type="text" placeholder="Your name" required>
+      </div>
+      <div class="field">
+        <label>Email</label>
+        <input type="email" placeholder="you@email.com" required>
+      </div>
+      <div class="field">
+        <label>What season are you in right now? <span class="optional">optional</span></label>
+        <textarea placeholder="A sentence or two is plenty…"></textarea>
+      </div>
+      <div class="submit-row">
+        <button type="submit" class="btn">Reserve my spot</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-name">Krista Kenney <em>·</em> Soft Power, Steady Living™</div>
+    <div class="footer-links">
+      <a href="#approach">About</a>
+      <a href="#invitation">Join</a>
+      <a href="mailto:hello@kristakenney.com">Contact</a>
+    </div>
+  </div>
+  <div class="footer-meta">
+    <div>© 2026 Krista Kenney · All rights reserved</div>
+    <div>hello@kristakenney.com</div>
+  </div>
+</footer>
+
+</body>
+</html>
