@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Krista Kenney — Soft Power, Steady Living™</title>
+<title>Krista Kenney · Soft Power, Steady Living™</title>
 <meta name="description" content="A six-week coaching cohort for ambitious women who are tired of pushing harder. Find your way back to clarity, calm, and confidence.">
 
 <meta property="og:type" content="website">
-<meta property="og:title" content="Krista Kenney — Soft Power, Steady Living™">
-<meta property="og:description" content="A six-week coaching cohort for women who want clarity, calm, and confidence — without losing themselves.">
+<meta property="og:title" content="Krista Kenney · Soft Power, Steady Living™">
+<meta property="og:description" content="A six-week coaching cohort for women who want clarity, calm, and confidence, without losing themselves.">
 <meta property="og:image" content="og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -32,20 +32,21 @@
 
 <style>
 :root{
-  --rose:        #EEE2DE;
-  --rose-2:      #E4D2CD;
-  --rose-3:      #D9C1BA;
-  --rose-card:   #F7EBE7;
-  --chocolate:   #2F261F;
-  --chocolate-2: #3A2F26;
-  --ink:         #2A201A;
-  --ink-soft:    #5E5147;
-  --ink-quiet:   #8E8273;
-  --taupe:       #A37C72;
-  --taupe-deep:  #845E55;
-  --taupe-soft:  #C8A99F;
-  --rule:        #D5BFB7;
-  --rule-soft:   #E2D0CA;
+  /* Forest + Cream + Rust */
+  --rose:        #F4EDDE;  /* warm cream page */
+  --rose-2:      #E9DFC6;  /* deeper cream hero/logistics */
+  --rose-3:      #D6C7A0;  /* portrait fallback */
+  --rose-card:   #FAF4E6;  /* pale cream card */
+  --chocolate:   #1E2E22;  /* deep forest dark sections */
+  --chocolate-2: #283A2D;  /* footer */
+  --ink:         #2A2419;  /* warm dark brown text */
+  --ink-soft:    #5C5443;  /* secondary */
+  --ink-quiet:   #8A8170;  /* tertiary */
+  --taupe:       #C45A35;  /* rust - rules + medium italic */
+  --taupe-deep:  #A04420;  /* deep rust - buttons + key italic */
+  --taupe-soft:  #E5A687;  /* light rust - italic on dark */
+  --rule:        #D2C9AE;
+  --rule-soft:   #E0D8BD;
 }
 
 *{box-sizing:border-box;margin:0;padding:0}
@@ -137,9 +138,9 @@ nav.top .nav-cta:hover{
   padding:160px 24px 120px;
   background:
     linear-gradient(180deg,
-      rgba(232,210,205,0.55) 0%,
-      rgba(217,193,186,0.4) 50%,
-      rgba(238,226,222,0.7) 100%),
+      rgba(233,223,198,0.55) 0%,
+      rgba(214,199,160,0.4) 50%,
+      rgba(244,237,222,0.7) 100%),
     url('https://images.unsplash.com/photo-1490750967868-a8bb07a67005?w=2400&q=85&auto=format')
       center/cover no-repeat,
     var(--rose-2);
@@ -150,7 +151,7 @@ nav.top .nav-cta:hover{
   inset:0;
   background:radial-gradient(ellipse at center,
     transparent 30%,
-    rgba(238,226,222,0.35) 100%);
+    rgba(244,237,222,0.35) 100%);
   pointer-events:none;
 }
 .hero-inner{
@@ -224,7 +225,7 @@ nav.top .nav-cta:hover{
 .btn-light{background:#FFFFFF;color:var(--chocolate)}
 .btn-light:hover{background:var(--rose-card);color:var(--chocolate)}
 
-/* TYPE SCALE — proper hierarchy */
+/* TYPE SCALE - proper hierarchy */
 .display-xl{
   font-family:'Cormorant Garamond',serif;
   font-weight:300;
@@ -361,7 +362,7 @@ nav.top .nav-cta:hover{
   max-width:22ch;
   letter-spacing:-0.012em;
 }
-.dark-section h2 em{font-style:italic;color:#E5C7BD;font-weight:400}
+.dark-section h2 em{font-style:italic;color:#E5A687;font-weight:400}
 .dark-section .sub{
   font-family:'Cormorant Garamond',serif;
   font-style:italic;
@@ -385,9 +386,11 @@ nav.top .nav-cta:hover{
   gap:18px;
 }
 .dash-list li::before{
-  content:"—";
+  content:"·";
   color:var(--taupe-soft);
   font-style:italic;
+  font-size:1.4em;
+  line-height:1;
 }
 
 /* SECTION: program snapshot */
@@ -422,11 +425,13 @@ nav.top .nav-cta:hover{
 }
 .includes li:last-child{border-bottom:none}
 .includes li::before{
-  content:"—";
+  content:"·";
   color:var(--taupe);
+  font-size:1.4em;
+  line-height:1;
 }
 
-/* SECTION: logistics — practical info */
+/* SECTION: logistics - practical info */
 .logistics{
   background:var(--rose-2);
   text-align:center;
@@ -531,7 +536,7 @@ nav.top .nav-cta:hover{
 }
 @media (max-width:560px){.blend-list{columns:1}}
 
-/* Portrait — straight, no tilt */
+/* Portrait - straight, no tilt */
 .portrait-frame{
   background:#FFFFFF;
   padding:20px 20px 20px;
@@ -617,7 +622,7 @@ nav.top .nav-cta:hover{
   inset:0;
   background:
     radial-gradient(ellipse at top,
-      rgba(132,94,85,0.25) 0%,
+      rgba(160,68,32,0.28) 0%,
       transparent 60%);
   pointer-events:none;
 }
@@ -638,7 +643,7 @@ nav.top .nav-cta:hover{
   font-family:'Cormorant Garamond',serif;
   font-size:1.2rem;
   line-height:1.6;
-  color:#D9C1BA;
+  color:#D6C7A0;
   max-width:520px;
   margin:0 auto 56px;
 }
@@ -647,7 +652,7 @@ nav.top .nav-cta:hover{
   margin:0 auto;
   text-align:left;
   padding-top:32px;
-  border-top:1px solid rgba(213,191,183,0.18);
+  border-top:1px solid rgba(229,166,135,0.22);
 }
 .invitation form .form-label{
   font-family:'Montserrat',sans-serif;
@@ -680,7 +685,7 @@ nav.top .nav-cta:hover{
 .field input, .field textarea{
   width:100%;
   background:transparent;
-  border:1px solid rgba(213,191,183,0.3);
+  border:1px solid rgba(229,166,135,0.32);
   padding:14px 18px;
   font-family:'Cormorant Garamond',serif;
   font-size:1.02rem;
@@ -701,10 +706,10 @@ nav.top .nav-cta:hover{
 .invitation .btn{background:var(--rose);color:var(--chocolate)}
 .invitation .btn:hover{background:#FFFFFF;color:var(--chocolate)}
 
-/* FOOTER — slim */
+/* FOOTER - slim */
 footer{
   background:var(--chocolate-2);
-  color:#B5A89E;
+  color:#A8B59E;
   padding:56px 0 32px;
   text-align:center;
 }
@@ -733,7 +738,7 @@ footer{
   text-transform:uppercase;
 }
 .footer-links a{
-  color:#B5A89E;
+  color:#A8B59E;
   text-decoration:none;
   transition:color .25s ease;
 }
@@ -741,12 +746,12 @@ footer{
 .footer-meta{
   margin-top:32px;
   padding-top:24px;
-  border-top:1px solid rgba(213,191,183,0.12);
+  border-top:1px solid rgba(229,166,135,0.14);
   font-family:'Montserrat',sans-serif;
   font-size:0.65rem;
   letter-spacing:0.22em;
   text-transform:uppercase;
-  color:#8E8273;
+  color:#7E8675;
   max-width:1180px;
   margin-left:auto;
   margin-right:auto;
@@ -787,7 +792,7 @@ input:focus-visible, textarea:focus-visible{
   <div class="hero-inner hero-fade">
     <div class="eyebrow">a six-week coaching cohort</div>
     <h1>Soft <em>Power,</em><br>Steady <em>Living</em><span class="tm">™</span></h1>
-    <p class="lede">A steadier, more grounded way to move through your life — for the woman who has been holding everything together.</p>
+    <p class="lede">A steadier, more grounded way to move through your life. For the woman who has been holding everything together.</p>
     <a class="btn" href="#invitation">Join the Cohort</a>
   </div>
 </section>
@@ -798,15 +803,15 @@ input:focus-visible, textarea:focus-visible{
       <span class="eyebrow">on being stretched thin</span>
       <hr class="rule-thin" aria-hidden="true">
     </div>
-    <p class="lede-block">You've been holding everything together for everyone else. You're capable, committed, and deeply responsible — but also tired, stretched thin, and <em>craving space to breathe.</em></p>
+    <p class="lede-block">You've been holding everything together for everyone else. You're capable, committed, and deeply responsible. But also tired, stretched thin, and <em>craving space to breathe.</em></p>
 
     <div class="thoughts-column">
-      <p class="label">If you've ever thought —</p>
+      <p class="label">If you've ever thought…</p>
       <p class="thought">"I don't feel like myself anymore."</p>
       <p class="thought">"I'm overwhelmed, but I keep going."</p>
       <p class="thought">"I want to be present, not just productive."</p>
       <p class="thought">"I'm ambitious, but I'm exhausted."</p>
-      <p class="thought">"Something has to shift — I just don't know what."</p>
+      <p class="thought">"Something has to shift. I just don't know what."</p>
       <p class="closing">…then you're in the right place.</p>
     </div>
   </div>
@@ -819,7 +824,7 @@ input:focus-visible, textarea:focus-visible{
       <hr class="rule-thin" aria-hidden="true">
     </div>
     <h2 class="display-xl" style="text-align:center;margin-bottom:32px">A return to <em>steadiness, clarity, and self-trust.</em></h2>
-    <p class="opener">Soft Power, Steady Living™ is a coaching experience designed for women navigating the messy, beautiful intersections of —</p>
+    <p class="opener">Soft Power, Steady Living™ is a coaching experience designed for women navigating the messy, beautiful intersections of…</p>
 
     <ul class="intersections">
       <li>Work</li>
@@ -843,7 +848,7 @@ input:focus-visible, textarea:focus-visible{
 <section class="dark-section">
   <div class="wrap-narrow">
     <span class="eyebrow">what you'll experience</span>
-    <h2>Through evidence-informed tools, weekly coaching, and guided reflection — <em>you'll learn how to:</em></h2>
+    <h2>Through evidence-informed tools, weekly coaching, and guided reflection, <em>you'll learn how to:</em></h2>
     <p class="sub">A gentler, wiser way to live.</p>
 
     <ul class="dash-list">
@@ -865,7 +870,7 @@ input:focus-visible, textarea:focus-visible{
       <hr class="rule-thin" aria-hidden="true">
     </div>
     <h2 class="display-l" style="text-align:center">Six weeks. <em>One steady cohort.</em></h2>
-    <p class="opener" style="text-align:center">What's included —</p>
+    <p class="opener" style="text-align:center">What's included:</p>
 
     <ul class="includes">
       <li>Six weeks of live group coaching</li>
@@ -916,8 +921,8 @@ input:focus-visible, textarea:focus-visible{
       <div class="about-text">
         <span class="eyebrow">about krista</span>
         <h2 class="display-xl">Coaching that sees <em>the whole woman.</em></h2>
-        <p>As a working mom, educator, and researcher, Krista understands the realities women face — <strong>the emotional load, the identity shifts, the invisible labor, the pressure to be everything to everyone.</strong></p>
-        <p>Her work blends systems thinking with deep compassion. Practical frameworks, evidence-informed teaching, and conversations that meet you exactly where you are — without asking you to perform harder or become someone else.</p>
+        <p>As a working mom, educator, and researcher, Krista understands the realities women face: <strong>the emotional load, the identity shifts, the invisible labor, the pressure to be everything to everyone.</strong></p>
+        <p>Her work blends systems thinking with deep compassion. Practical frameworks, evidence-informed teaching, and conversations that meet you exactly where you are, without asking you to perform harder or become someone else.</p>
 
         <div class="blend">
           <div class="blend-title">A blended practice of</div>
@@ -955,17 +960,17 @@ input:focus-visible, textarea:focus-visible{
     <div class="faq-list">
       <div class="faq-item">
         <div class="faq-q">Is this for me if I'm not a mother?</div>
-        <div class="faq-a">Yes. The cohort is designed for any woman navigating the emotional load of work, caregiving, ambition, and identity — whether or not she has children. The work translates.</div>
+        <div class="faq-a">Yes. The cohort is designed for any woman navigating the emotional load of work, caregiving, ambition, and identity, whether or not she has children. The work translates.</div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q">What if I miss a session?</div>
-        <div class="faq-a">All live sessions are recorded and shared within 24 hours. The reflection practices and community remain available throughout — <em>this work is designed for women whose lives don't always cooperate.</em></div>
+        <div class="faq-a">All live sessions are recorded and shared within 24 hours. The reflection practices and community remain available throughout. <em>This work is designed for women whose lives don't always cooperate.</em></div>
       </div>
 
       <div class="faq-item">
         <div class="faq-q">Is this therapy?</div>
-        <div class="faq-a">No. This is coaching — forward-looking, practice-based, and rooted in evidence from organizational behavior and burnout research. Krista will recommend a therapist if that's what you actually need.</div>
+        <div class="faq-a">No. This is coaching: forward-looking, practice-based, and rooted in evidence from organizational behavior and burnout research. Krista will recommend a therapist if that's what you actually need.</div>
       </div>
 
       <div class="faq-item">
@@ -975,7 +980,7 @@ input:focus-visible, textarea:focus-visible{
 
       <div class="faq-item">
         <div class="faq-q">What if it's not the right fit?</div>
-        <div class="faq-a">Reach out before the cohort begins and we'll have an honest conversation. The goal is not to fill seats — it's to make sure this is genuinely the right next step for you.</div>
+        <div class="faq-a">Reach out before the cohort begins and we'll have an honest conversation. The goal is not to fill seats. It's to make sure this is genuinely the right next step for you.</div>
       </div>
     </div>
   </div>
@@ -985,9 +990,9 @@ input:focus-visible, textarea:focus-visible{
   <div class="invitation-inner wrap-narrow">
     <span class="eyebrow">a warm invitation</span>
     <h2>You don't have to keep holding everything alone.</h2>
-    <p class="invitation-body">If you're ready to move through your life with more steadiness, clarity, and soft power — I'd love to walk with you.</p>
+    <p class="invitation-body">If you're ready to move through your life with more steadiness, clarity, and soft power, I'd love to walk with you.</p>
 
-    <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you — we\'ll be in touch';">
+    <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thank you. We\'ll be in touch';">
       <div class="form-label">Reserve your spot in the next cohort</div>
 
       <div class="field">
